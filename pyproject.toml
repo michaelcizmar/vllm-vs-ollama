@@ -1,14 +1,9 @@
-[tool.poetry]
-name = "vllm"
+[project]
+name = "vllm-vs-ollama"
 version = "0.1.0"
-description = ""
-authors = ["michaelcizmar <michael.cizmar@mcplusa.com>"]
+description = "Simple project to test tokens per second between vllm and ollama"
 readme = "README.md"
-
-[tool.poetry.dependencies]
-python = ">=3.12,<3.14"
-
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+]
